@@ -13,10 +13,10 @@
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <style>
-    /* Fit the full name within its own column, clear of the portrait. */
-    .hero-copy { min-width: 0; container-type: inline-size; }
-    .hero .hero-copy h1.hero-name {
-      font-size: min(80px, 9.6cqi);
+    /* Fit the full name within its own column, on desktop and mobile. */
+    #home .hero-copy { container-type: inline-size; min-width: 0; }
+    #home .hero-copy h1 {
+      font-size: min(80px, 10cqi);
       white-space: nowrap;
     }
   </style>
@@ -132,7 +132,7 @@
       <div class="hero-copy">
         <div class="availability"><span class="status-dot"></span> Available for opportunities beginning May 2027</div>
         <p class="hero-role">Ph.D. Candidate in Transportation Engineering · NJIT</p>
-        <h1 class="hero-name">Md Tufajjal Hossain</h1>
+        <h1>Md Tufajjal Hossain</h1>
         <p class="hero-statement">Transportation engineering meets artificial intelligence.</p>
         <p class="hero-description">I develop physics-informed, data-driven approaches to understand traffic networks, identify emerging safety risks, and support better decisions in transportation systems.</p>
         <div class="hero-actions">
