@@ -1,0 +1,333 @@
+\documentclass[11pt, a4paper]{article}
+
+\usepackage[a4paper, left=1.6cm, right=1.6cm, top=1.5cm, bottom=1.6cm]{geometry}
+\usepackage{fontspec}
+\usepackage[english]{babel}
+\setmainfont{Liberation Serif}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{RGB}{20,60,110}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=accent,
+    urlcolor=accent,
+    citecolor=accent,
+    pdftitle={Md Tufajjal Hossain - Curriculum Vitae},
+    pdfauthor={Md Tufajjal Hossain},
+    pdfsubject={Transportation Engineering Research and Professional Experience}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[R]{\footnotesize\color{gray} Md Tufajjal Hossain -- Curriculum Vitae}
+\fancyfoot[C]{\footnotesize\color{gray} Page \thepage\ of \pageref{LastPage}}
+% First page style
+\fancypagestyle{firstpage}{
+    \fancyhf{}
+    \fancyfoot[C]{\footnotesize\color{gray}
+        Page \thepage\ of \pageref{LastPage}}
+    \renewcommand{\headrulewidth}{0pt}
+}
+
+
+
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+\newcommand{\cvsection}[1]{%
+  \vspace{8pt}%
+  {\large\bfseries\color{black}\MakeUppercase{#1}}\par
+  \vspace{-3pt}%
+  {\color{black}\rule{\linewidth}{0.8pt}}\par
+  \vspace{3pt}%
+}
+
+\newcommand{\cvsubsection}[1]{%
+  \vspace{4pt}%
+  {\normalsize\bfseries #1}\par
+  \vspace{1pt}%
+}
+
+\newcommand{\entry}[2]{%
+  \noindent\begin{tabularx}{\linewidth}{@{}X r@{}}
+  \textbf{#1} & #2
+  \end{tabularx}\par
+}
+
+\newcommand{\subentry}[2]{%
+  \noindent\begin{tabularx}{\linewidth}{@{}X r@{}}
+  \textit{#1} & \textit{#2}
+  \end{tabularx}\par
+}
+
+\setlist[itemize]{leftmargin=1.4em, itemsep=1.5pt, topsep=1.5pt, partopsep=0pt, parsep=0pt}
+\setlist[enumerate]{leftmargin=1.8em, itemsep=2pt, topsep=1.5pt, partopsep=0pt, parsep=0pt}
+
+\begin{document}
+\thispagestyle{firstpage}
+
+%======================================================================
+% HEADER
+%======================================================================
+\begin{center}
+    {\LARGE\bfseries MD TUFAJJAL HOSSAIN}\\[3pt]
+    Ph.D.\ Candidate in Transportation Engineering (Expected Spring 2027)\\
+    Department of Civil and Environmental Engineering, New Jersey Institute of Technology, Newark, NJ 07102\\[2pt]
+    \href{mailto:mh684@njit.edu}{mh684@njit.edu} \\[2pt]
+    \href{https://scholar.google.com/citations?hl=en&user=6OWHpusAAAAJ}{Google Scholar} \quad|\quad
+    \href{https://orcid.org/0000-0002-9533-6740}{ORCID: 0000-0002-9533-6740} \quad|\quad
+    \href{https://www.linkedin.com/in/md-tufajjal-hossain-b31287177}{LinkedIn} \quad|\quad \href{https://github.com/Tufajjal-H005}{GitHub}
+\end{center}
+
+%======================================================================
+% EDUCATION
+%======================================================================
+\cvsection{Education}
+
+\entry{New Jersey Institute of Technology (NJIT), Newark, NJ}{Jan.\ 2023 -- Spring 2027 (Expected)}
+Ph.D.\ in Transportation Engineering, GPA: 3.96/4.00 \\
+Dissertation: \textit{A Physics-Informed Graph Transformer (PIGT) Framework for OD-Agnostic Traffic Assignment} \\
+Advisor: Dr.\ Joyoung Lee
+\vspace{3pt}
+
+\entry{Central South University, Changsha, China}{Sep.\ 2021 -- Dec.\ 2022}
+M.Sc.\ Program in Transportation Engineering (Coursework completed; transitioned directly to Ph.D.\ at NJIT), GPA: 3.85/4.00 \\
+Completed all coursework (29.5 credits) and passed thesis proposal online during COVID-19 travel restrictions prior to entering the Ph.D.\ program at NJIT.
+\vspace{3pt}
+
+\entry{Pabna University of Science and Technology (PUST), Pabna, Bangladesh}{Mar.\ 2019}
+B.Sc.\ in Urban and Regional Planning, GPA: 3.64/4.00
+
+%======================================================================
+% RESEARCH INTERESTS
+%======================================================================
+\cvsection{Research Interests}
+\begin{itemize}
+    \item \textbf{Traffic Flow Modeling and Network Operations:} physics-informed machine learning for traffic state estimation; origin--destination (OD) demand estimation and traffic assignment; incident detection and transportation systems management and operations (TSM\&O).
+    \item \textbf{Connected Vehicles and Traffic Safety:} connected-vehicle telematics and trajectory analytics; surrogate safety measures; crash risk and crash frequency modeling; data-driven safety screening and countermeasure decision support for state DOTs.
+    \item \textbf{AI for Transportation Systems:} graph neural networks, graph transformers, physics-informed neural networks, and explainable/agentic AI for transportation decision support.
+    \item \textbf{Intelligent Transportation Systems and Sensing:} roadside sensing, crowdsourced alerts, and connected-vehicle data as supplements to traditional traffic monitoring programs.
+\end{itemize}
+
+%======================================================================
+% PUBLICATIONS
+%======================================================================
+\cvsection{Publications}
+
+\cvsubsection{Peer-Reviewed Journal Articles}
+\begin{enumerate}
+    \item \textbf{Hossain, M.\ T.}, Lee, J., Besenski, D., Ban, J., \& Spasovic, L. (2026). A data-driven framework for scenario-based safety service patrol route prioritization using historical crash data. \textit{Applied Sciences}, 16(17), 8894.
+    \item Jeon, W., Lee, J., Kim, J., \& \textbf{Hossain, M.\ T.} (2026). Physics-informed neural networks for non-recurrent traffic congestion detection: A case study on the Seoul Ring Expressway. \textit{Symmetry}, 18(8), 1394.
+    \item \textbf{Hossain, M.\ T.}, Lee, J., Besenski, D., \& Spasovic, L. (2026). Evaluating harsh braking events as a surrogate measure of crash risk using connected-vehicle telematics. \textit{Vehicles}, 8(3), 68.
+    \item \textbf{Hossain, M.\ T.}, Lee, J., Besenski, D., Dimitrijevic, B., \& Spasovic, L. (2025). Developing a prediction model for real-time incident detection leveraging user-oriented participatory sensing data. \textit{Information}, 16(6), 423.
+\end{enumerate}
+
+\cvsubsection{TRB Peer-Reviewed Conference Papers}
+\begin{enumerate}
+    \item \textbf{Hossain, M.\ T.}, \& Lee, J. (2027). Physics-Informed Graph Transformer (PIGT) for hourly origin--destination estimation from partial traffic observations. \textit{106th Transportation Research Board (TRB) Annual Meeting}, Washington, D.C. \textbf{Accepted for presentation} (TRBAM-27-04930).
+    \item \textbf{Hossain, M.\ T.}, Lee, J., Besenski, D., Ban, J., \& Spasovic, L. (2026). A data-driven framework for optimal safety service patrol route identification based on historical crash data. \textit{105th Transportation Research Board (TRB) Annual Meeting}, Washington, D.C., January 11--15, 2026.
+    \item \textbf{Hossain, M.\ T.}, Lee, J., Besenski, D., \& Spasovic, L. (2025). Real-time incident detection through predictive modeling of crowdsourced Waze data. \textit{104th Transportation Research Board (TRB) Annual Meeting}, Washington, D.C., January 5--9, 2025.
+\end{enumerate}
+
+\cvsubsection{Manuscripts in Preparation}
+\begin{enumerate}
+    \item \textbf{Hossain, M.\ T.}, \& Lee, J. Estimating hourly origin--destination demand from partial traffic observations using a Physics-Informed Graph Transformer.
+    \item \textbf{Hossain, M. T.,} et al. Explainable monthly segment-level crash frequency prediction: A concept-group additive negative binomial (CGA-NB) framework for robustness under incomplete data and distribution shifts.
+\end{enumerate}
+
+\cvsubsection{Earlier International Conference Proceedings (2017--2019)}
+\begin{enumerate}
+    \item Chakma, M., \textbf{Hossain, M.\ T.}, \& Pramanik, M.\ A. (2019). Parking problem analysis at the town center of Rangamati Municipality. \textit{Proceedings of the 2nd International Conference on Planning, Architecture and Civil Engineering}, RUET, Bangladesh, Feb.\ 7--9, 2019. ISBN: 978-984-34-5881-0.
+    \item \textbf{Hossain, M.\ T.}, Sadat, N.\ M., Chakma, M., \& Hossain, N. (2018). Analysis of traffic intensity variation in major intersections of a secondary city in Bangladesh: A case study on Pabna Municipality. \textit{Proceedings of the 4th International Conference on Advances in Civil Engineering (ICACE)}, CUET, Bangladesh, Dec.\ 19--21, 2018. ISBN: 978-984-34-5617-5.
+    \item Rana, S.\ M., \textbf{Hossain, M.\ T.}, \& Sadat, N.\ M. (2017). Traffic pattern analysis of an urban area: A case study of Pabna Municipality in Bangladesh. \textit{Proceedings of the 1st International Conference on Planning, Architecture and Civil Engineering}, RUET, Bangladesh, Feb.\ 9--11, 2017. ISBN: 978-984-34-2155-8.
+\end{enumerate}
+
+\cvsubsection{Sponsored Research Technical Reports (Prepared for NJDOT)}
+\textit{Role: Lead graduate researcher responsible for data analysis, modeling, and technical report drafting.}
+\begin{enumerate}
+    \item Lee, J., Besenski, D., Spasovic, L., \textbf{Hossain, M.\ T.}, \& Talebidalouei, M. (2026). \textit{Evaluation of FHWA-method AADT estimates: Comparison with NJDOT AADT by year, volume group, and functional class (2023--2025)} (Final Report). ITS Resource Center, NJIT.
+    \item Lee, J., Besenski, D., Spasovic, L., \& \textbf{Hossain, M.\ T.} (2025). \textit{Application of harsh braking as a surrogate measure of crash risk on New Jersey interstate highways using Drivewyze telematics data} (Final Report). ITS Resource Center, NJIT.
+    \item Lee, J., Besenski, D., Spasovic, L., \& \textbf{Hossain, M.\ T.} (2025). \textit{A data-driven framework for optimal safety service patrol route identification based on historical crash data} (Final Report). ITS Resource Center, NJIT.
+    \item Lee, J., Besenski, D., Spasovic, L., \& \textbf{Hossain, M.\ T.} (2024). \textit{Examining the applicability of Waze crash alert as a real-time crash detection tool} (Final Report). ITS Resource Center, NJIT.
+    \item Lee, J., Besenski, D., \& \textbf{Hossain, M.\ T.} (2023). \textit{Traffic counts estimation using high-resolution connected vehicles trajectory data} (Final Report). ITS Resource Center, NJIT.
+\end{enumerate}
+
+\cvsubsection{ITS Best Practices Scan Reports (Technical Memoranda, Prepared for NJDOT)}
+\textit{Role: Reviewed national ITS and TSM\&O practices, authored case study summaries, and drafted recommendations.}
+\begin{itemize}
+    \item \textit{Traffic Detection and Analytics} (Sep.\ 2025); \textit{National Review of 511 Traveler Information Systems} (Sep.\ 2024); \textit{Freeway Management} (Sep.\ 2023); \textit{Arterial Management} (Sep.\ 2023). ITS Resource Center, NJIT.
+\end{itemize}
+
+%======================================================================
+% RESEARCH EXPERIENCE
+%======================================================================
+\cvsection{Research Experience}
+
+\entry{Doctoral Researcher, Dept.\ of Civil and Environmental Engineering, NJIT}{Jan.\ 2023 -- Present}
+\begin{itemize}
+    \item \textbf{Physics-Informed Network Flow Estimation (Dissertation):} Designed PIGT, a graph transformer--LSTM architecture with a BPR-based soft physics penalty, to infer network-level link flows on South Korean expressways from trip generation data and partial trajectory observations without requiring an OD matrix.
+    \item \textbf{Physics-Informed Hourly OD Estimation:} Adapted the PIGT framework to estimate hourly OD demand from partial traffic observations without a seed matrix, using physics constraints to regularize the underdetermined inverse problem (TRB 2027, accepted).
+    \item \textbf{Physics-Informed Congestion Detection:} Co-authored a physics-informed neural network study embedding the LWR traffic flow model to detect non-recurrent congestion on the Seoul Ring Expressway (\textit{Symmetry}, 2026).
+    \item \textbf{Explainable Crash Frequency Modeling:} Developed a Concept-Group Additive Negative Binomial (CGA-NB) model with SHAP for monthly segment-level crash prediction on New Jersey highways, benchmarking statistical, ML, and LLM robustness under incomplete data and distribution shifts (manuscript in preparation), and prototyping X-SAFE to pair explanations with DOT countermeasures.
+\end{itemize}
+\vspace{3pt}
+
+\entry{Graduate Research Assistant, ITS Resource Center (ITSRC), NJIT}{Summers 2023--2025; Summer 2026 -- Present}
+\textit{Conducted data analysis, modeling, and reporting on NJDOT-sponsored operational research projects:}
+\begin{itemize}
+    \item \textbf{Incident and Crash Data Reconciliation (2026 -- Present, NJDOT):} Evaluating NJDOT OpenReach incident records against Numetric crash data (2018--2024) across varying milepost and time windows to diagnose unmatched crashes on interstates and major arterials.
+    \item \textbf{FHWA AADT Evaluation (2026, NJDOT):} Compared FHWA-method AADT estimates against NJDOT AADT across years, volume groups, and functional classes (2023--2025); delivered final report to NJDOT.
+    \item \textbf{Connected-Vehicle Surrogate Safety (2025, NJDOT):} Analyzed over 8.5 million Drivewyze connected-vehicle telemetry records to evaluate their predictive relationship with segment-level interstate crashes (\textit{Vehicles}, 2026; NJDOT Research Showcase Best Poster Award).
+    \item \textbf{Safety Service Patrol Route Prioritization (2025, NJDOT):} Developed a scenario-based framework ranking high-risk highway segments from historical crash patterns to optimize patrol routing (\textit{Applied Sciences}, 2026; TRB 2026).
+    \item \textbf{Crowdsourced Incident Detection (2024, NJDOT):} Built a machine learning classifier distinguishing verified Waze crash alerts from false alarms for real-time incident detection (\textit{Information}, 2025; TRB 2025).
+    \item \textbf{Connected-Vehicle Traffic Counts \& ITS Scans (2023--2025, NJDOT):} Evaluated high-resolution connected-vehicle trajectories as supplementary traffic counts; supported roadside sensor deployment and authored four annual ITS Best Practices Scans.
+\end{itemize}
+\vspace{3pt}
+
+\entry{Undergraduate Research Assistant, Geospatial Analytics Lab, PUST}{Jun.\ 2018 -- Feb.\ 2019}
+\begin{itemize}
+    \item Contributed to field data collection, spatial analysis, literature reviews, and manuscript preparation for urban traffic and parking studies.
+\end{itemize}
+
+%======================================================================
+% TEACHING AND MENTORING EXPERIENCE
+%======================================================================
+\cvsection{Teaching and Mentoring Experience}
+
+\entry{Teaching Assistant, Dept.\ of Civil and Environmental Engineering, NJIT}{Spring 2023 -- Spring 2026 (7 Semesters)}
+\vspace{2pt}
+\subentry{CE350: Transportation Engineering (Core Undergraduate Course)}{Spring 2024 -- Spring 2026 (5 Semesters)}
+\begin{itemize}
+    \item Taught PTV VISSIM traffic microsimulation and Highway Capacity Software (HCS/HCM7) level-of-service analysis.
+    \item Coordinated field traffic data collection equipment and guided student teams from raw intersection counts to calibrated VISSIM models; graded assignments and proctored exams.
+\end{itemize}
+\vspace{2pt}
+\subentry{MET237: Strength of Materials Laboratory}{Spring 2023 -- Spring 2025 (4 Semesters)}
+\begin{itemize}
+    \item Delivered pre-lab lectures, guided hands-on experiments, graded lab reports with emphasis on physical reasoning and experimental error, and tutored students.
+\end{itemize}
+\vspace{2pt}
+\subentry{CE320A: Hydraulics Laboratory}{Spring 2023, Summer 2023, Fall 2023 (3 Semesters)}
+\begin{itemize}
+    \item Configured laboratory instruments, assisted with lecture notes and handouts, and supported hands-on lab sessions.
+\end{itemize}
+\vspace{2pt}
+\subentry{MECH236: Engineering Dynamics}{Fall 2025, Spring 2026 (2 Semesters)}
+\begin{itemize}
+    \item Conducted one-on-one tutoring sessions, graded assignments, and proctored exams.
+\end{itemize}
+\vspace{3pt}
+
+\cvsubsection{Student Mentoring}
+\begin{itemize}
+    \item \textbf{Graduate Peer Mentoring (NJIT, 2024--2026):} Informally assisted M.S.\ and junior Ph.D.\ students in the research lab with narrowing literature gaps, navigating connected-vehicle and crash datasets, debugging codebases, and structuring early-stage analyses.
+    \item \textbf{Undergraduate Project Guidance (NJIT, 2024--2026):} Mentored undergraduate CE350 project teams through field data collection, model calibration, and technical reporting.
+\end{itemize}
+
+%======================================================================
+% TEACHING INTERESTS
+%======================================================================
+\cvsection{Teaching Interests}
+\begin{itemize}
+    \item \textbf{Undergraduate:} Transportation Engineering, Traffic Engineering, Transportation Engineering Laboratory, and Civil Engineering Data Analysis.
+    \item \textbf{Graduate:} Traffic Flow Theory, Intelligent Transportation Systems, Transportation Safety, Traffic Simulation and Modeling, and Transportation Data Analytics.
+    \item \textbf{Proposed elective:} \textit{Transportation Data Analytics and Machine Learning} -- an applied course covering multimodal mobility data, explainable safety analytics, physics-informed traffic modeling, and transportation agency applications.
+\end{itemize}
+
+%======================================================================
+% PRESENTATIONS
+%======================================================================
+\cvsection{Selected Presentations}
+
+\cvsubsection{National and Regional Conferences}
+\begin{itemize}
+    \item \textit{From Crash Data to Action: An Agentic AI Framework for Segment-Level Crash Frequency Prediction.} 28th Annual NJDOT Research Showcase, West Windsor, NJ, Oct.\ 2026. Poster.
+    \item \textit{X-SAFE: An Agentic AI Framework for Segment-Level Crash Frequency Prediction on New Jersey Interstate Highways.} ITSNJ Annual Meeting, Princeton, NJ, Oct.\ 2026. Poster.
+    \item \textit{A Data-Driven Framework for Optimal Safety Service Patrol Route Identification Based on Historical Crash Data.} TRB 105th Annual Meeting, Washington, D.C., Jan.\ 2026. Poster.
+    \item \textit{Harsh Braking as a Surrogate for Crash Risk: A Segment-Level Analysis with Connected Vehicle Telematics.} 27th Annual NJDOT Research Showcase, West Windsor, NJ, Oct.\ 2025. Oral and Poster.
+    \item \textit{Crash Risk Based Routing of Highway Safety Service Patrols: A Data-Driven Framework Based on Historical Crash Data.} ITSNJ Annual Meeting, Princeton, NJ, Oct.\ 2025. Poster.
+    \item \textit{Real-Time Incident Detection Through Predictive Modeling of Crowdsourced Waze Data.} TRB 104th Annual Meeting, Washington, D.C., Jan.\ 2025. Poster.
+    \item \textit{Improving Emergency Response Time Through Dynamic Traffic Event Recognition: A Data-Driven Analysis of Waze Crash Alerts.} ITSNJ Annual Meeting, Princeton, NJ, Oct.\ 2024. Poster.
+    \item \textit{Traffic Crash Severity Prediction Using Synthesized Crash Description Narratives and Large Language Model (LLM).} ITSNJ Annual Meeting, Princeton, NJ, Oct.\ 2024. Poster.
+    \item \textit{Connected Vehicles Data: A New Horizon for Estimating Traffic Counts.} 25th Annual NJDOT Research Showcase, West Windsor, NJ, Oct.\ 2023. Poster.
+\end{itemize}
+
+\cvsubsection{Internal Research Showcases}
+\begin{itemize}
+    \item \textit{A Data-Driven Framework for Proactive Safety Service Patrol Route Optimization.} Dana Knox Research Showcase, NJIT, 2026. Poster.
+    \item \textit{Improving Real-Time Incident Detection Using Crowdsourced Waze Data for Emergency Response and Traffic Management.} Dana Knox Research Showcase, NJIT, 2025. Poster.
+    \item \textit{Harsh Braking as a Surrogate for Crash Risk: A Segment-Level Analysis with Connected Vehicle Telematics.} Graduate Research Day, NJIT, 2025. Poster.
+\end{itemize}
+
+%======================================================================
+% HONORS AND AWARDS
+%======================================================================
+\cvsection{Honors and Awards}
+\begin{itemize}
+    \item \textbf{Best Poster Award}, 27th Annual NJDOT Research Showcase, 2025, for ``Harsh Braking as a Surrogate for Crash Risk: A Segment-Level Analysis with Connected Vehicle Telematics.'' Featured in an NJDOT Technology Transfer interview.
+    \item \textbf{\href{https://www.itsnj.org/scholarships}{Outstanding Graduate Student Award}}, Intelligent Transportation Society of New Jersey (ITSNJ), 2025.
+    \item \textbf{Best Poster Award}, ITSNJ Annual Meeting, 2024, for ``Traffic Crash Severity Prediction Using Synthesized Crash Description Narratives and Large Language Model (LLM).''
+    \item \textbf{GSA Travel Award}, New Jersey Institute of Technology, Feb.\ 2024 and Feb.\ 2025.
+    \item \textbf{Central South University Full Scholarship}, China, 2021 (merit-based full tuition, housing, insurance, and stipend for M.Sc.\ study).
+    \item \textbf{Meritorious Scholarship}, Pabna University of Science and Technology, 2013--2019.
+\end{itemize}
+
+%======================================================================
+% SERVICE AND LEADERSHIP
+%======================================================================
+\cvsection{Professional Service and Leadership}
+\begin{itemize}
+    \item \textbf{Manuscript Reviewer}, 106th Transportation Research Board (TRB) Annual Meeting, 2027.
+    \item \textbf{President}, Bangladesh Graduate Student Association (BGSA), NJIT, Apr.\ 2026 -- Present.
+    \item \textbf{Assistant Seminar Coordinator}, Transportation Graduate Seminar, NJIT, 2025.
+\end{itemize}
+
+\cvsubsection{Professional Memberships}
+\begin{itemize}
+    \item Full Member, Sigma Xi, The Scientific Research Honor Society (2026 -- Present)
+    \item Student Member, Institute of Transportation Engineers (ITE)
+    \item Associate Member, Bangladesh Institute of Planners (BIP)
+\end{itemize}
+
+%======================================================================
+% RESEARCH FEATURES AND MEDIA
+%======================================================================
+\cvsection{Research Features and Media}
+\begin{itemize}
+    \item NJDOT Technology Transfer (2026). \href{https://njdottechtransfer.net/interview-with-2025-njdot-research-showcase-poster-award-winner-md-tufajjal-hossain/}{Interview with 2025 NJDOT Research Showcase Poster Award Winner: Md Tufajjal Hossain}. Jan.\ 21, 2026.
+    \item NJIT College of Engineering (2025). \href{https://myemail.constantcontact.com/subject.html?soid=1120323553974&aid=pao-ygxrx7Y}{Developing a Prediction Model to Enhance Real-Time Incident Detection Leveraging Waze Data}. CEE Newsletter, Winter 2025.
+    \item NJIT Research (2025). \href{https://research.njit.edu/sites/research/files/2025\%20Research\%20Magazine\%20PDF.pdf}{Automating Safety on Bustling Streets}. \textit{NJIT Research: Linking Laboratories to Live}.
+\end{itemize}
+
+%======================================================================
+% TECHNICAL SKILLS & PROFESSIONAL EXPERIENCE
+%======================================================================
+\cvsection{Technical Skills and Professional Development}
+\begin{itemize}
+    \item \textbf{Traffic Engineering \& Operations:} HCM7 freeway and signalized intersection capacity analysis; traffic microsimulation; field traffic data collection; AADT evaluation; incident detection; crash risk and safety modeling.
+    \item \textbf{Software:} PTV VISSIM, PTV VISTRO, Highway Capacity Software (HCS), CARLA simulator, ArcGIS, AutoCAD 2D.
+    \item \textbf{Programming \& AI Modeling:} Python, R, MATLAB, SQL; machine learning, deep learning, graph neural networks and graph transformers, physics-informed neural networks, reinforcement learning, LLM-based multi-agent frameworks (LangGraph).
+    \item \textbf{Professional Training:} Freeway Capacity Analysis Training (HCM7/HCS2023, 4 PDHs) and Signal Capacity Analysis Training (HCM7/HCS2023, 4 PDHs), Sampson Engineering LLC, Aug.\ 2023.
+\end{itemize}
+
+\cvsection{Additional Professional Experience}
+\entry{GIS Analyst, CivilTech Development Level, Dhaka, Bangladesh}{Mar.\ 2019 -- Aug.\ 2020}
+\begin{itemize}
+    \item Converted AutoCAD 2D drawings into geospatial datasets, performed spatial analysis, and produced topographic maps (DEM, contour, and physical feature maps) and 2D floor designs.
+\end{itemize}
+
+%======================================================================
+% REFERENCES
+%======================================================================
+\cvsection{References}
+Available upon request.
+
+\end{document}
