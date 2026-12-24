@@ -12,6 +12,14 @@
   <title>Md Tufajjal Hossain | Transportation Engineering & AI</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Fit the full name within its own column, clear of the portrait. */
+    .hero-copy { min-width: 0; container-type: inline-size; }
+    .hero .hero-copy h1.hero-name {
+      font-size: min(80px, 9.6cqi);
+      white-space: nowrap;
+    }
+  </style>
   <script>try { const saved = localStorage.getItem('mth-theme'); if(saved === 'dark') document.documentElement.dataset.theme='dark'; } catch(e) {}</script>
   <script defer src="script.js"></script>
 </head>
@@ -124,7 +132,7 @@
       <div class="hero-copy">
         <div class="availability"><span class="status-dot"></span> Available for opportunities beginning May 2027</div>
         <p class="hero-role">Ph.D. Candidate in Transportation Engineering · NJIT</p>
-        <h1>Md Tufajjal<br class="desktop-break"> Hossain<span class="hero-period">.</span></h1>
+        <h1 class="hero-name">Md Tufajjal Hossain</h1>
         <p class="hero-statement">Transportation engineering meets artificial intelligence.</p>
         <p class="hero-description">I develop physics-informed, data-driven approaches to understand traffic networks, identify emerging safety risks, and support better decisions in transportation systems.</p>
         <div class="hero-actions">
