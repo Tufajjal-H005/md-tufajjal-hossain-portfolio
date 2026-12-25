@@ -633,3 +633,7 @@ body.modal-open{overflow:hidden}
 }
 @media(max-width:430px){.roadmap-ready .roadmap-launch{left:10px;right:auto;bottom:10px;padding:7px 10px}}
 @media print{.roadmap-panel,.roadmap-launch,.roadmap-backdrop{display:none!important}.roadmap-ready main,.roadmap-ready .footer{width:100%;margin-left:0}}
+
+/* Preserve the entire 2024 award photograph, including both presenters. */
+.award-visual--poster img{object-fit:contain;object-position:center;background:#132d3b}
+.award-project-link{border:0;padding:0;background:transparent;text-align:left;cursor:pointer;font-family:inherit;line-height:1.5}
